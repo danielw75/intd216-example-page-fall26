@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" role="img" aria-labelledby="t">
+  <title id="t">The form developing: a pencil sketch, a cardboard box, and the laser-cut box</title>
+  <rect width="720" height="405" fill="#F6F1E7"/>
+  <g transform="translate(0 72)">
+  <!-- sketch: loose lines -->
+  <g fill="none" stroke="#6B6358" stroke-width="3" stroke-linecap="round">
+    <path d="M55 80 L195 76 L198 168 L52 171 Z"/>
+    <path d="M60 86 L192 82"/>
+    <circle cx="90" cy="125" r="10"/><circle cx="125" cy="126" r="10"/><circle cx="160" cy="124" r="10"/>
+  </g>
+  <!-- cardboard: flat brown box -->
+  <rect x="285" y="78" width="150" height="92" fill="#CFC6B4" stroke="#1F1B16" stroke-width="4"/>
+  <path d="M285 78 l20 -18 h150 l-20 18" fill="#CFC6B4" stroke="#1F1B16" stroke-width="4"/>
+  <path d="M435 170 l20 -18 v-92" fill="none" stroke="#1F1B16" stroke-width="4"/>
+  <!-- laser cut: finger joints -->
+  <g stroke="#1F1B16" stroke-width="4" fill="#F6F1E7">
+    <path d="M520 80 h20 v-8 h20 v8 h20 v-8 h20 v8 h20 v-8 h20 v8 h10 v90 h-130 Z"/>
+  </g>
+  <g fill="#A4401F">
+    <circle cx="555" cy="125" r="10"/><circle cx="595" cy="125" r="10"/><circle cx="635" cy="125" r="10"/>
+  </g>
+  <g fill="#1F1B16" font-family="system-ui, sans-serif" font-size="18" text-anchor="middle">
+    <text x="125" y="215">Sketch</text>
+    <text x="365" y="215">Cardboard</text>
+    <text x="595" y="215">Laser-cut</text>
+  </g>
+  </g>
+</svg>

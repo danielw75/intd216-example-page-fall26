@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Turnover Lamp — an explainer</title>
+  <meta name="description" content="A homemade lamp that keeps time for a fire lookout's rounds.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <img class="hero" src="images/hero.svg" alt="The Turnover Lamp on a desk by a window at dusk, three of its five lights lit." width="1200" height="600">
+
+    <div class="column">
+      <h1>The Turnover Lamp</h1>
+      <p class="lede">A homemade lamp that keeps time for a fire lookout's rounds.</p>
+    </div>
+
+    <nav class="column">
+      <ul class="jump-links">
+        <li><a href="#what">What it is</a></li>
+        <li><a href="#who">Who it's for</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#remix">The remix</a></li>
+        <li><a href="#made">How it was made</a></li>
+        <li><a href="https://github.com/example/turnover-lamp">Source on GitHub</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="column">
+
+    <section id="what">
+      <h2>What it is</h2>
+      <p>The Turnover Lamp is a small wooden box with a row of five lights on its front. Turn it over and it starts counting half an hour; the lights come on one by one as the time passes. When all five are lit, it is time to step outside and look.</p>
+      <p>It works like an hourglass that you can read from across a room. There is no screen, no sound and no app. It runs on a rechargeable battery for about a week, and it does one job: it keeps a steady rhythm for someone whose work depends on looking up at the right moment.</p>
+    </section>
+
+    <section id="who">
+      <h2>Who it's for</h2>
+      <p>Our Lookout spends the fire season alone in a tower on a hill, from June to September. There is no phone signal, and the only power comes from one small solar panel that also has to run a radio and a reading light. A supply truck comes up the road every two weeks. Anything the Lookout uses has to be simple, sturdy and easy on the battery.</p>
+      <p>The days have a rhythm: look out at the horizon, write what you see in the log, make tea, look out again. Every half hour the Lookout walks around the catwalk with binoculars and checks for smoke in each direction. Missing a round matters, because a fire caught early is a fire that can still be stopped.</p>
+      <p>The lamp is for the hours in between. A phone alarm would mean charging a phone, and a ticking clock gets easy to ignore. With the lamp, the Lookout can read, cook or rest and still see, with a glance across the room, how long until the next round is due. At the end of a round they turn the box over, and the count starts again.</p>
+      <figure>
+        <img src="images/lookout.svg" alt="A fire lookout tower alone on a hill." width="720" height="405" loading="lazy">
+        <figcaption>The fire lookout tower: no phone signal, one small solar panel.</figcaption>
+      </figure>
+    </section>
+
+    <section id="how">
+      <h2>How it works</h2>
+      <p>Everything the lamp does happens in three steps, and none of them needs a screen or a manual.</p>
+      <ol>
+        <li><strong>Flip it.</strong> A tilt switch inside the box notices that it has been turned over. That resets the count to zero and switches all the lights off, so turning the box over is how you start every half hour.</li>
+        <li><strong>Lights fill.</strong> One light comes on every six minutes. Two lights means twelve minutes have passed; four means there are six minutes left. You never need to read a number, only to count lights. When the fifth light comes on, the row blinks slowly for a minute: a nudge, not an alarm.</li>
+        <li><strong>Touch to dim.</strong> A strip of copper on the lid senses a fingertip. Touch it once and the lights turn down for the night, so the lamp does not keep the Lookout awake. Touch it again and they go back to full brightness.</li>
+      </ol>
+      <figure>
+        <img src="images/how-it-works.svg" alt="The three steps drawn as three boxes." width="720" height="405" loading="lazy">
+        <figcaption>One action, one thing to watch, one thing to touch.</figcaption>
+      </figure>
+    </section>
+
+    <section id="remix">
+      <h2>The remix</h2>
+      <p>The lamp combines two projects from the Arduino Starter Kit. Each one did half of what we wanted, and putting them together gave us a device neither could be on its own.</p>
+      <ul>
+        <li><a href="https://www.instructables.com/Digital-Hourglass">Digital Hourglass</a>: the tilt switch and the row of lights that count time. We kept the idea of turning the device over to restart it, and slowed the count from seconds to minutes.</li>
+        <li><a href="https://www.instructables.com/Touch-Lamp">Touch Lamp</a>: the copper touch sensor. In the original it switches a light on and off; we used it to dim the lights instead, so the lamp can stay on through the night.</li>
+      </ul>
+      <p>The hardest part of the remix was making the two programs share one board: the timer had to keep counting while the touch sensor listened.</p>
+    </section>
+
+    <section id="made">
+      <h2>How it was made</h2>
+      <p>The first sketches tried a round lamp, like a small lantern you could hang by the window. On paper it looked friendly, but when we acted out the routine we saw the problem: a round lamp is awkward to turn over, and it rolls. A box was easier to flip, harder to knock off the desk, and gave us a flat front for the row of lights.</p>
+      <p>A cardboard version settled the size. We built three, from one that fit in a pocket to one the size of a shoebox. The smallest had no room for the Arduino and battery; the largest felt like furniture. The middle one was big enough for the electronics and small enough to hold and turn over with one hand, and the lights could be seen from three metres away.</p>
+      <p>The final box was laser-cut from 3 mm plywood with finger joints, so it holds together without glue and can be opened to charge the battery. The lights sit in a row of drilled holes on the front, behind a strip of frosted acrylic that softens them. The copper strip runs along the lid, where a hand naturally rests when picking the box up. One change came late: we moved the touch strip from the side to the top after testing showed people kept dimming the lamp by accident when they flipped it.</p>
+      <figure>
+        <img src="images/process.svg" alt="The form in three stages: a pencil sketch, a cardboard box, and a plywood box with finger joints." width="720" height="405" loading="lazy">
+        <figcaption>Sketch, cardboard, laser-cut.</figcaption>
+      </figure>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="column">
+      <p>Page by Sam Example. Device made with Alex Example.</p>
+      <p>INTD-216, Emily Carr University, Fall 2026.</p>
+      <p>Hand-coded in HTML and CSS.</p>
+      <p><a href="https://github.com/example/turnover-lamp">Source on GitHub</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

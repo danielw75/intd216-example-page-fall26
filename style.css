@@ -1,0 +1,131 @@
+/*
+  style.css — written by hand from the Figma design system.
+  Each custom property below matches a Figma variable or text style:
+  color/background in Figma becomes --color-background here.
+*/
+
+/* 1. The design system */
+:root {
+  /* Color */
+  --color-background: #F6F1E7;
+  --color-text: #1F1B16;
+  --color-accent: #A4401F;
+  --color-muted: #6B6358;
+  --color-border: #CFC6B4;
+
+  /* Spacing */
+  --space-s: 8px;
+  --space-m: 16px;
+  --space-l: 32px;
+  --space-xl: 64px;
+
+  /* Type: a system font stack, so no font is downloaded */
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Reading width */
+  --column: 720px;
+}
+
+/* 2. Page basics */
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font);
+  font-size: 18px;      /* text style: body */
+  line-height: 28px;
+}
+
+.column {
+  max-width: var(--column);
+  margin: 0 auto;
+  padding: 0 var(--space-m);
+}
+
+/* 3. Text styles */
+h1 {
+  font-size: 40px;      /* text style: heading */
+  line-height: 48px;
+  margin: 0 0 var(--space-s);
+}
+
+h2 {
+  font-size: 24px;      /* text style: subheading */
+  line-height: 32px;
+  font-weight: 600;
+  margin: 0 0 var(--space-m);
+}
+
+p, ul, ol {
+  margin: 0 0 var(--space-m);
+}
+
+.lede {
+  color: var(--color-muted);
+}
+
+a {
+  color: var(--color-accent);
+}
+
+/* 4. Header */
+.site-header {
+  padding-top: var(--space-l);
+}
+
+.hero {
+  display: block;
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  margin: 0 auto var(--space-l);
+}
+
+/* Jump links: a row of links to the sections below */
+.jump-links {
+  list-style: none;
+  padding: 0 0 var(--space-m);
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s) var(--space-m);
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* 5. Sections */
+section {
+  padding: var(--space-xl) 0 0;
+}
+
+/* 6. Figures */
+figure {
+  margin: var(--space-l) 0 0;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--color-border);
+}
+
+figcaption {
+  font-size: 14px;      /* text style: caption */
+  line-height: 20px;
+  color: var(--color-muted);
+  margin-top: var(--space-s);
+}
+
+/* 7. Footer */
+.site-footer {
+  margin-top: var(--space-xl);
+  padding: var(--space-l) 0;
+  border-top: 1px solid var(--color-border);
+  font-size: 14px;      /* text style: caption */
+  line-height: 20px;
+  color: var(--color-muted);
+}
+
+.site-footer p {
+  margin: 0 0 var(--space-s);
+}

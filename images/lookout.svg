@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" role="img" aria-labelledby="t">
+  <title id="t">A fire lookout tower alone on a hill</title>
+  <rect width="720" height="405" fill="#F6F1E7"/>
+  <g transform="translate(0 72)">
+  <path d="M0 230 Q180 170 360 190 T720 210 V333 H0 Z" fill="#CFC6B4"/>
+  <!-- tower legs and braces -->
+  <g fill="none" stroke="#1F1B16" stroke-width="4">
+    <path d="M300 200 L330 110 M420 200 L390 110 M305 185 L415 185 M315 155 L405 155 M325 125 L395 125 M305 185 L405 155 M415 185 L315 155"/>
+    <!-- cab and roof -->
+    <rect x="315" y="70" width="90" height="40" fill="#F6F1E7"/>
+    <path d="M305 70 L360 40 L415 70 Z" fill="#F6F1E7"/>
+    <line x1="335" y1="70" x2="335" y2="110"/>
+    <line x1="385" y1="70" x2="385" y2="110"/>
+  </g>
+  <!-- the lamp glowing in the window, the sun, trees -->
+  <circle cx="360" cy="86" r="7" fill="#A4401F"/>
+  <circle cx="600" cy="60" r="18" fill="#A4401F"/>
+  <path d="M60 225 l20 -40 l20 40 Z M520 215 l18 -36 l18 36 Z M630 220 l16 -32 l16 32 Z" fill="#6B6358"/>
+  </g>
+</svg>
